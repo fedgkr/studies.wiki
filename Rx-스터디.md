@@ -1,8 +1,12 @@
+# 0. Index
+
+1. <a href="#1-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B0%9C%EC%9A%94">스터디 개요</a>
+2. <a href="#2-ms%EB%8A%94-reactivex%EB%A5%BC-%EC%99%9C-%EB%A7%8C%EB%93%A4%EC%97%88%EC%9D%84%EA%B9%8C">MS는 ReactiveX를 왜 만들었을까?</a>
 
 
 # 1. 스터디 개요
 
-- 주제
+- 주제: Reactive Programming, ReactiveX, RxJS 
 - 일정
 - 참여자
 
