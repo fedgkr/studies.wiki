@@ -7,10 +7,10 @@
 # 1. 스터디 개요
 
 - 주제: Reactive Programming, ReactiveX, RxJS 
-- 일정
-- 참여자
+- 일정: 2016.7.21 ~ 진행중
+- 참여자: 이두용, 김훈민, 문주영, 김태훈, 손찬욱, 주우영, 김대근, 정남훈, 양정윤
 
-# 2. MS는 ReactiveX를 왜 만들었을까?
+# 2. MS는 ReactiveX를 왜 만들었을까?(정리중)
 
 ## ReactiveX…?
 
