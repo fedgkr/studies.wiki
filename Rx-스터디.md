@@ -37,7 +37,8 @@ ReactiveX는 옵저버블 시퀀스(observable sequence)를 이용하여 비동�
  - [Microsoft Live Labs의 Volta 프로젝트 CTP - MSDN](https://blogs.msdn.microsoft.com/bkchung/2007/12/06/microsoft-live-labs-volta-ctp/)
  - [진정한 웹다중Tier개발의 시작? VOLTA플랫폼](http://blog.lemonbrain.net/21)
 - 웹의 특성상 자연스레 이벤트 기반 비동기 로직을 처리해야 일이 많았는데, 이를 해결하는 과정에서 Reactive Framework를 만들었다. 이후에 MS의 실험적 프로젝트였던 Volta는 어떤 이유로 종료되었고, 에릭 마이어는 Reactive Framework를 별도로 분리하여 프로젝트를 계속 진행한다.
-    - 에릭 마이어가 Rx에 대해서 했던 말을 통해 목적한 바를 유추할 수 있다. "Of all the work I’ve done in my career so far, this is the most exciting. […] I know it’s a bold statement, but I really believe that the problem of asynchronous programming events has been solved."
+    - 에릭 마이어가 Rx에 대해서 했던 말을 통해 목적한 바를 유추할 수 있다. 
+    - "Of all the work I’ve done in my career so far, this is the most exciting. […] I know it’s a bold statement, but I really believe that the problem of asynchronous programming events has been solved."
 
 ### 2009. 11. 17, Reactive Extensions for .NET의 첫 릴리즈
     - [릴리즈 노트](https://blogs.msdn.microsoft.com/rxteam/2010/10/28/release-notes/) 참고
